@@ -10,6 +10,9 @@
 8. [Rian Rietveld](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Nerd#rian-rietveld)
 
 ## 🔀 [Weekly Mingle](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Mingle)
-
+1. [Build in Amsterdam](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Mingle#build-in-amsterdam)
+2. [Label A](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Mingle#label-a)
+3. [DEPT](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Mingle#dept)
+4. [De Voorhoede](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Mingle#de-voorhoede)
 
 ## :memo: [Artikelen](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Artikelen)
