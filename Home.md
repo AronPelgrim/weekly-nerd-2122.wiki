@@ -1,1 +1,1 @@
-## Welkom bij de documentatie van de Weekly Nerd.
+Welkom bij de documentatie van de Weekly Nerd.
