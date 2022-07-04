@@ -1,4 +1,9 @@
 # Cyd Stumpel
+* Creative Freelance Developer.
+* Gericht op toegankelijkheid.
+* Gebruikt Wordpress maar met eigen code.
+* Gericht op development deel.
+* Jury Awwwards.
 
 # Alvaro Montoro
 
