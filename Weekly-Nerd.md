@@ -84,3 +84,15 @@
 * a sentence in alt tekst, capture the important bits. 
 
 # Rian Rietveld
+* Bij cognitieve beperkingen werken de hersenen anders.
+* Zijn verschillen in tijdelijk en permanente cognitieve beperkingen.
+* Permanent; ADHD, autisme, dyslexie, angststoornissen.
+* Tijdelijk; kater, moeheid, emotioneel (boos/verdrietig/geïrriteerd), Luide omgeving.
+* Consistente navigatie en lay-out.
+* Leg iconen uit met woord.
+* Maak tekst zo duidelijk mogelijk door koppen.
+* Animaties moeten uitgezet kunnen worden.
+* Maak informatie zo visueel mogelijk.
+* Maak goed gebruik van proximity.
+* Maak gebruik van feed forward bij formulier.
+* Omschrijf wat er gebeurt bij submit.
