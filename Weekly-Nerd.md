@@ -3,6 +3,18 @@
 # Alvaro Montoro
 
 # Fenna de Wilde
+* Toegankelijkheid is belangrijk.
+* Focus state.
+* Focus lock models.
+* Escape voor uit models gaan.
+* Max width CH gebruiken voor tekst.
+* Media prefers reduced motion.
+* Sliders Op tab animeren.
+* Button met icon; tekst toevoegen.
+* Generative art; kunstenaar en machine.
+* Matt Deslauriers.
+* Daniel shiffman.
+* Request animation frame.
 
 # Krijn Hoetmer
 
