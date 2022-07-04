@@ -6,6 +6,14 @@
 * Jury Awwwards.
 
 # Alvaro Montoro
+* Woont in Austin, Texas.
+* Ui manager bij Visa.
+* CSS kunstenaar.
+* CSS; A11y, styling, drawing, coding.
+* Aantal games en tekeningen gemaakt met puur CSS.
+* Simpele HTML/CSS over veel libraries.
+* Vaak beter CSS dan SVG.
+* Gebruik maken van SASS scheelt enorm qua code.
 
 # Fenna de Wilde
 * Toegankelijkheid is belangrijk.
