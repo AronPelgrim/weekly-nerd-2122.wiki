@@ -30,6 +30,16 @@
 * Request animation frame.
 
 # Krijn Hoetmer
+* Is een frontend developer.
+* Houdt van badminton en kwam zo op een concept.
+* Live scorebord app voor badmintonwedstrijden.
+* App wordt geactiveerd door QR code.
+* QR-code vertaling tekst naar pixels.
+* Web app is nooit echt af, altijd weer toevoegingen.
+* HTML belangrijke eerste focus.
+* Eenvoud is alles.
+* Progressive enhancement.
+* Doorontwikkeling is moeilijk.
 
 # Vitaly Friedman
 * Organizations are inherently complex.
