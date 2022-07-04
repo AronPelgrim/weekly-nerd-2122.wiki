@@ -16,3 +16,6 @@
 4. [De Voorhoede](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Weekly-Mingle#de-voorhoede)
 
 ## :memo: [Artikelen](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Artikelen)
+1. [Vanilla JavaScript vs frameworks](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Artikelen#vanilla-javascript-vs-frameworks)
+2. [Helderheid over CSS units](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Artikelen#helderheid-over-css-units)
+3. [Responsive typografie met CSS clamp](https://github.com/AronPelgrim/weekly-nerd-2122/wiki/Artikelen#responsive-typografie-met-css-clamp)
