@@ -1,5 +1,5 @@
 # Vanilla JavaScript vs frameworks
 
-# Helderheid over CSS units
+# Clarity about CSS units
 
-# Responsive typografie met CSS clamp
+# Responsive typography with CSS clamp
