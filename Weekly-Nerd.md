@@ -34,6 +34,19 @@
 * Continue with warning and errors, validators are not bulletproof.
 
 # Chanel
+* Mappenstructuur is ingewikkelder in bedrijfsleven.
+* Git wordt gebruikt.
+* Debuggen is handig met git, paar commits terug gaan.
+* NPM wordt vaak gebruikt.
+* Worden vaak libraries gebruikt zoals React en Next.js.
+* TypeScript, efficiënt ziet snel bugs. 
+* ESLint, basisregels afspreken.
+* Prettier, formatter die alles gelijk trekt.
+* Sass, extensie bovenop CSS.
+* Webpack/vite; alle dingen builden.
+* Babel; compiler voor next generation js.
+* azure/azure devops; app live zetten.
+* Lokaal > remote > main > dev > acc.
 
 # Léonie Watson
 
