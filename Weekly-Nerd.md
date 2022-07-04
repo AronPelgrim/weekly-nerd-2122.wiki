@@ -49,5 +49,15 @@
 * Lokaal > remote > main > dev > acc.
 
 # Léonie Watson
+* Structure is important.
+* Good experience: recognition and identify.
+* Reader mode; more convenient.
+* CSS speech-emphasis elements-ssml change character voice.
+* Lang and break elements.
+* Users have to make choices, alt tekst can be long.
+* Be specific with alt tekst.
+* Use grammar and punctuation according to rules.
+* Gov.uk.
+* a sentence in alt tekst, capture the important bits. 
 
 # Rian Rietveld
