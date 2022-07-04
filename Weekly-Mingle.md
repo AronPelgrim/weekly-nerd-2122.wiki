@@ -29,7 +29,7 @@
 * Tip; kies een kleine selectie van echt goede projecten uit voor portfolio.
 
 # De Voorhoede
-* Ik heb deze week helaas corona gehad, waardoor ik de Weekly Mingle niet heb kunnen bijwonen. *
+*Ik heb deze week helaas corona gehad, waardoor ik de Weekly Mingle niet heb kunnen bijwonen.*
 
 
 
