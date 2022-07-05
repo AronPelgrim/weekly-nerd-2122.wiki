@@ -74,14 +74,14 @@ p {
 ### Relative Units
 Relative units zijn handig voor het stylen van responsieve websites omdat ze relatief zijn ten opzichte van iets anders, kan zijn de grootte van het font, van de parent of de grootte van de viewport. Ze kunnen wel wat moeilijker zijn dan absolute units om te bepalen welke je wilt gebruiken, dus ik zal wederom de verschillen uitleggen. De lijst met relative units is redelijk groot, dus ik heb ervoor gekozen om in mijn ogen de belangrijkste en meest effectieve op te noemen.
 
-**```%```:** Ten opzichte van de waarde van het parent element.
+**```%```:** Procent; ten opzichte van de waarde van het parent element.
 ```css
 div > div {
    width: 20%;
 }
 ```
 
-**```em```:** Font size van de parent, in het geval van typografische properties zoals ```font-size```. In het geval van ```width``` is dit het font size van het element zelf.
+**```em```:** Font size van de parent, in het geval van typografische properties zoals ```font-size```. In het geval van ```width``` en soortgelijke properties, is dit het font size van het element zelf.
 ```css
 div > div {
    font-size: .5em;
@@ -89,7 +89,26 @@ div > div {
 }
 ```
 
-### Conclusie
+**```rem```:** Root em; grootte van het font size van de root element.
+```css
+div {
+   font-size: 2rem;
+}
+```
+
+**```ch```:** Character; 1 ch is gelijk aan de width van de huidige font’s 0.
+```css
+div {
+   width: 10ch;
+}
+```
+
+**```vh```:** View height; relatief aan de hoogte van de viewport, 1vh = 1/100 van de hoogte van de viewport.
+```css
+.wrapper {
+   height: 100vh;
+}
+```
 
 ### Bronnen
 1. CSS values and units - Learn web development | MDN. (2022, 15 juni). MDN. Geraadpleegd op 5 juli 2022, van https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units
