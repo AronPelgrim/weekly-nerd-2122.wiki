@@ -13,3 +13,5 @@ De conclusie die uit deze probleemvraag kan worden gehaald is een mooie, het is 
 ## Bronnen
 1. Anderson, J. (2021, 5 oktober). What is a JavaScript framework? General Assembly Blog. Geraadpleegd op 5 juli 2022, van https://generalassemb.ly/blog/what-is-a-javascript-framework/
 2. Ajibola, A. R. (2020, 19 april). Vanilla JS or Framework? DEV Community. Geraadpleegd op 5 juli 2022, van https://dev.to/ajibolarilwan14/vanilla-js-or-framework-22k4
+
+# Helderheid over CSS units
