@@ -1,5 +1,8 @@
 # Vanilla JavaScript vs frameworks
+Tegenwoordig zie je overal frameworks, er zijn een aantal populaire zoals React en Next.js, maar het lijkt wel alsof ieder bedrijf weer net iets anders gebruikt. Mijn vraag is waarom is dit nodig, kan het dan echt niet zonder vanilla JavaScript, of is dit gewoon om met de stroom mee te gaan, of juist omdat vanilla JavaScript niet meer standaard wordt aangeleerd. Wat de rede ook is, ik ga in dit artikel kijken wat de voor- en nadelen zijn van beide kanten. 
 
-# Clarity about CSS units
+## Over vanilla JavaScript
+Met vanilla JavaScript wordt kortgezegd bedoeld dat je je JavaScript schrijft zonder daarvoor een framework te gebruiken. Het mooie van het kennen van vanilla JavaScript is dat je elk web framework kunt leren, bijvoorbeeld React, Angular, Vue enzovoort. Verder zal het gebruik van vanilla JavaScript voor je app zal je geruststellen in het JavaScript ecosysteem wat telkens weer verandert en vernieuwd. Dat gezegd hebbende, is er ook een groot nadeel op te noemen wat vaak doorslaggevend is voor bedrijven om vanilla JavaScript niet te gebruiken. Het kost namelijk aanzienlijk meer tijd om al je code from scratch te schrijven. Het heeft natuurlijk geen nut om voor al je code het wiel opnieuw uit te vinden. En dat kan vaak wel het geval zijn met vanilla JavaScript.
 
-# Responsive typography with CSS clamp
+## Over frameworks
+Een JavaScript framework is een verzameling libraries die een web developer voorziet van vooraf geschreven code voor routinematige programmeertaken. Er zijn tegenwoordig ontzettend veel frameworks om uit te kiezen, maar laat ik eerst beginnen met waarom je überhaupt met een framework aan de slag zou willen gaan. Het mooie voordeel van het kiezen van een raamwerk is dat je veel tijd kan besparen met het coderen, waardoor je je tijd meer kan richten op specifiekere taken in tegenstelling tot te veel tijd zijn aan generieke taken. Ook is het zo dat 
