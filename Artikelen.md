@@ -15,3 +15,6 @@ De conclusie die uit deze probleemvraag kan worden gehaald is een mooie, het is 
 2. Ajibola, A. R. (2020, 19 april). Vanilla JS or Framework? DEV Community. Geraadpleegd op 5 juli 2022, van https://dev.to/ajibolarilwan14/vanilla-js-or-framework-22k4
 
 # Helderheid over CSS units
+De rede dat dit in mijn ogen een interessant onderwerp is om te bespreken, is omdat ik om me heen nog steeds veel verwarring hoor over de verschillende CSS units die er zijn. Waar mensen het vaak over eens zijn, is het feit dat het goed is om consistent te zijn met het gebruik van units, maar waar de verschillende units dan eigenlijk goed voor zijn is vaak nog een groot mysterie.
+
+### De verschillende units
