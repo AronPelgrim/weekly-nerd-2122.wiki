@@ -14,6 +14,7 @@ De conclusie die uit deze probleemvraag kan worden gehaald is een mooie, het is 
 1. Anderson, J. (2021, 5 oktober). What is a JavaScript framework? General Assembly Blog. Geraadpleegd op 5 juli 2022, van https://generalassemb.ly/blog/what-is-a-javascript-framework/
 2. Ajibola, A. R. (2020, 19 april). Vanilla JS or Framework? DEV Community. Geraadpleegd op 5 juli 2022, van https://dev.to/ajibolarilwan14/vanilla-js-or-framework-22k4
 
+
 # Helderheid over CSS units
 De rede dat dit in mijn ogen een interessant onderwerp is om te bespreken, is omdat ik om me heen nog steeds veel verwarring hoor over de verschillende CSS units die er zijn. Waar mensen het vaak over eens zijn, is het feit dat het goed is om consistent te zijn met het gebruik van units, maar waar de verschillende units dan eigenlijk goed voor zijn is vaak nog een groot mysterie.
 
@@ -146,6 +147,7 @@ We kunnen concluderen dat er vele soorten units zijn met vele verschillende func
 2. Mitchell, J. (2020, 3 september). CSS Units Explained. DigitalOcean Community. Geraadpleegd op 5 juli 2022, van https://www.digitalocean.com/community/tutorials/css-css-units-explained
 3. Are you using the right CSS units? (2021, 12 februari). [Video]. YouTube. https://www.youtube.com/watch?v=N5wpD9Ov_To&list=WL&index=6
 4. CSS Units: vh, vw, vmin, vmax #css #responsive #design. (2017, 18 februari). [Video]. YouTube. https://www.youtube.com/watch?v=IWFqGsXxJ1E
+
 
 # Fluid typography met CSS clamp
 
