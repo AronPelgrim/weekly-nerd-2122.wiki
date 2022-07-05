@@ -72,7 +72,14 @@ p {
 ```
 
 ### Relative Units
+Relative units zijn handig voor het stylen van responsieve websites omdat ze relatief zijn ten opzichte van iets anders, kan zijn de grootte van het font, van de parent of de grootte van de viewport. Ze kunnen wel wat moeilijker zijn dan absolute units om te bepalen welke je wilt gebruiken, dus ik zal de wederom de verschillen uitleggen. De lijst met relative units is redelijk groot, dus ik heb ervoor gekozen om in mijn ogen de belangrijkste en meest effectieve op te noemen.
 
+**```%```:** Procent; Relatief ten opzichte van de waarde van het parent element.
+```css
+div > div {
+   width: 20%;
+}
+```
 
 ### Conclusie
 
