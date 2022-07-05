@@ -22,7 +22,7 @@ Om te kiezen welke units je graag zou willen gebruiken, is het goed om eerst te 
 ### Absolute Units
 Absolute units hebben dezelfde grootte, ongeacht het parent element of de venstergrootte. Dat betekent dat een eigenschap die is ingesteld met een waarde die een absolute unit heeft, die grootte zal hebben wanneer deze wordt bekeken op een telefoon of op een grotere monitor en alles daartussenin. Het is alleen zo dat er tegenwoordig juist aan responsiveness moet worden gedacht. Daarom zijn deze units vaak niet relevant voor schermen. Ze worden nuttiger wanneer ze worden gebruikt voor print.
 
-```cm```: Centimeter; 1cm = 37.8px. 
+**```cm```:** Centimeter; 1cm = 37.8px. 
 ```css
 p {
    font-size: 0.6cm;
@@ -36,6 +36,11 @@ p {
 }
 ```
 
-
+**```q```:** Kwartmillimeter; 1Q = 1/40 van 1cm.
+```css
+p {
+   font-size: 10q;
+}
+```
 
 
