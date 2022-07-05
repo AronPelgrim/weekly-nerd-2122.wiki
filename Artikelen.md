@@ -147,3 +147,5 @@ We kunnen concluderen dat er vele soorten units zijn met vele verschillende func
 3. Are you using the right CSS units? (2021, 12 februari). [Video]. YouTube. https://www.youtube.com/watch?v=N5wpD9Ov_To&list=WL&index=6
 4. CSS Units: vh, vw, vmin, vmax #css #responsive #design. (2017, 18 februari). [Video]. YouTube. https://www.youtube.com/watch?v=IWFqGsXxJ1E
 
+# Fluid typography met CSS clamp
+
