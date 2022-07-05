@@ -17,4 +17,11 @@ De conclusie die uit deze probleemvraag kan worden gehaald is een mooie, het is 
 # Helderheid over CSS units
 De rede dat dit in mijn ogen een interessant onderwerp is om te bespreken, is omdat ik om me heen nog steeds veel verwarring hoor over de verschillende CSS units die er zijn. Waar mensen het vaak over eens zijn, is het feit dat het goed is om consistent te zijn met het gebruik van units, maar waar de verschillende units dan eigenlijk goed voor zijn is vaak nog een groot mysterie.
 
-### De verschillende units
+Om te kiezen welke units je graag zou willen gebruiken, is het goed om eerst te weten wat de verschillen zijn. Er is namelijk niet één unit die je voor altijd zou willen gebruiken, het ligt er namelijk compleet aan waar je ze voor nodig hebt. Je hebt twee soorten units; absolute units en relative units. 
+
+### Absolute Units
+Absolute units hebben dezelfde grootte, ongeacht het parent element of de venstergrootte. Dat betekent dat een eigenschap die is ingesteld met een waarde die een absolute unit heeft, die grootte zal hebben wanneer deze wordt bekeken op een telefoon of op een grotere monitor en alles daartussenin. Het is alleen zo dat er tegenwoordig juist aan responsiveness moet worden gedacht. Daarom zijn deze units vaak niet relevant voor schermen. Ze worden nuttiger wanneer ze worden gebruikt voor print.
+
+
+
+
