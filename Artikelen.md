@@ -43,4 +43,30 @@ p {
 }
 ```
 
+**```in```:** Inches; 1in = 2.54cm = 96px.
+```css
+p {
+   font-size: .3in;
+}
+```
 
+**```pc```:** Picas; 1pc = 1/6 van 1in.
+```css
+p {
+   font-size: 1.2pc;
+}
+```
+
+**```pt```:** Points; 1pt = 1/72 van 1in.
+```css
+p {
+   font-size: 12pt;
+}
+```
+
+**```px```:** Pixels; 1px = 1/96 van 1in.
+```css
+p {
+   font-size: 12px;
+}
+```
