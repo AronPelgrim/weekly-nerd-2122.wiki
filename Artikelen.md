@@ -70,3 +70,14 @@ p {
    font-size: 12px;
 }
 ```
+
+### Relative Units
+
+
+### Conclusie
+
+### Bronnen
+1. CSS values and units - Learn web development | MDN. (2022, 15 juni). MDN. Geraadpleegd op 5 juli 2022, van https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units
+2. Mitchell, J. (2020, 3 september). CSS Units Explained. DigitalOcean Community. Geraadpleegd op 5 juli 2022, van https://www.digitalocean.com/community/tutorials/css-css-units-explained
+3. Are you using the right CSS units? (2021, 12 februari). [Video]. YouTube. https://www.youtube.com/watch?v=N5wpD9Ov_To&list=WL&index=6
+
