@@ -105,13 +105,45 @@ div {
 
 **```vh```:** View height; relatief aan de hoogte van de viewport, 1vh = 1/100 van de hoogte van de viewport.
 ```css
-.wrapper {
+div {
    height: 100vh;
 }
 ```
+
+**```vw```:** View width; relatief aan de breedte van de viewport, 1vw = 1/100 van de breedte van de viewport.
+```css
+div {
+   width: 50vw;
+}
+```
+
+**```vmin```:** View minimum; relatief aan de huidige kleinste afmeting van de viewport, 1vmin = 1/100 van de huidige kleinste afmeting van de viewport.
+```css
+div {
+   width: 50vmin;
+}
+```
+
+**```vmax```:** View maximum; relatief aan de huidige grootste afmeting van de viewport, 1vmax = 1/100 van de huidige grootste afmeting van de viewport.
+```css
+div {
+   width: 50vmax;
+}
+```
+
+**```ex```:** Relatief aan de hoogte van het font size's huidige "x".
+```css
+p {
+   line-height: 1ex;
+}
+```
+
+### Conclusie
+We kunnen concluderen dat er vele soorten units zijn met vele verschillende functies. Ik ben erachter gekomen dat het helemaal geen kwestie is van alleen maar consistentie in het gebruik van units, maar dat je het op de manieren moet gebruiken waar ze goed voor zijn. 
 
 ### Bronnen
 1. CSS values and units - Learn web development | MDN. (2022, 15 juni). MDN. Geraadpleegd op 5 juli 2022, van https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units
 2. Mitchell, J. (2020, 3 september). CSS Units Explained. DigitalOcean Community. Geraadpleegd op 5 juli 2022, van https://www.digitalocean.com/community/tutorials/css-css-units-explained
 3. Are you using the right CSS units? (2021, 12 februari). [Video]. YouTube. https://www.youtube.com/watch?v=N5wpD9Ov_To&list=WL&index=6
+4. CSS Units: vh, vw, vmin, vmax #css #responsive #design. (2017, 18 februari). [Video]. YouTube. https://www.youtube.com/watch?v=IWFqGsXxJ1E
 
