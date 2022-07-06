@@ -188,3 +188,10 @@ html {
 ### Moderne fluid typography
 <img width="500" alt="Schermafbeelding 2022-03-08 144013" src="https://user-images.githubusercontent.com/74137185/177539918-d4aaa7a2-5808-485e-9bd3-021ef36753db.png">
 
+Zoals je in de bovenstaande afbeelding kan bekijken, was de reactie op de introductie van CSS ```clamp()``` erg enthousiast. Deze functie heeft drie waarden, een minimumgrens, een voorkeurswaarde en een maximumgrens, en het klemt als het ware de huidige waarde tussen die grenzen. Het is dus een soort combinatie van ```min()``` en ```max()```, met hele duidelijke gebruikskenmerken. In het onderstaande voorbeeld kan je zien hoe ```clamp()``` kan worden gebruikt.
+```css
+html {
+  font-size: clamp(2em, 4vw, 6em);
+}
+```
+
