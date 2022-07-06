@@ -153,3 +153,21 @@ We kunnen concluderen dat er vele soorten units zijn met vele verschillende func
 Dit is een interessant onderwerp om te bespreken, het is namelijk denk ik voor iedereen wel bekent dat een website tegenwoordig responsive moet zijn. Er zijn tegenwoordig natuurlijk zo veel verschillende devices, dat je rekening moet houden met al die schermformaten. Hoe we dit als developers gewoonlijk aanpakken, is dat we de waarden van de typografie laten veranderen op specifieke breakpoints. De typografische elementen zullen er zo misschien doorsnee goed uitzien, maar is dat vaak niet zo bij elementen die heel dicht bij die breakpoint zitten. Dan zou een logische oplossing kunnen zijn om meer van die breakpoints te gebruiken om zo het risico te verkleinen dat een device die breakpoint net niet heeft. Het probleem daarvan is dat dit ontzettend veel complexiteit zal opleveren wat de code compleet onoverzichtelijk zal maken. Wat hier wel de beste oplossing voor is, is het niet alleen responsive, maar ook fluid te maken. Bij fluid typography schaalt het font size soepel tussen de minimum- en maximumwaarde, afhankelijk van de breedte van de viewport.
 
 ### Oude tactiek fluid typography
+De eerste echte CSS implementatie van fluid typography kwam met de introductie van ```CSS-calc``` en viewport units zoals ```vw``` en ```vh```. Je zou kunnen denken, waarom kan je niet alleen de viewport units gebruiken, dat zou het toch ook fluid maken? Dat is ook wel zo, maar de schommelingen in grootte zijn dan zo extreem dat het niet mooi uit komt. Zoals ik al zei, kon dit gedeeltelijk opgelost worden met ```calc()```. In het onderstaande voorbeeld wil ik dat het font size tussen 16px op een 320px-scherm en 22px op een 1000px-scherm gaat. 
+```css
+html {
+  font-size: 16px;
+}
+@media screen and (min-width: 320px) {
+  html {
+    font-size: calc(16px + 6 * ((100vw - 320px) / 680));
+  }
+}
+@media screen and (min-width: 1000px) {
+  html {
+    font-size: 22px;
+  }
+} 
+```
+Met dit soort berekeningen wordt de complexiteit dus wel aardig groot als je deze tactiek ook echt voor meerdere elementen wil gaan gebruiken. Ik moet eerlijk bekennen dat dit voor mij in ieder geval wel te complex gaat worden.
+
