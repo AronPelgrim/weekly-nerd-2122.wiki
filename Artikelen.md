@@ -178,7 +178,7 @@ html {
 }
 ```
 
-Hetzelfde kan je doen met ```max()```. Alleen zal in dit geval altijd de grootste van de twee waarden aan worden gehouden. Zo zet je een minimum in de vorm van die absolute unit. In het onderstaande geval zal het font size dus altijd 10vw zijn, tenzij deze vw kleiner is dan 30px, dan zal de size bij 30px blijven hangen.
+Hetzelfde kan je doen met ```max()```. Alleen zal in dit geval altijd de grootste van de twee waarden aan worden gehouden. Zo zet je een minimum in de vorm van die absolute unit. In het onderstaande geval zal het font size dus altijd 10vw zijn, maar niet als deze vw kleiner is dan 30px, dan zal de size bij 30px blijven hangen.
 ```css
 html {
   font-size: max(10vw, 30px);
@@ -194,4 +194,21 @@ html {
   font-size: clamp(2em, 4vw, 6em);
 }
 ```
+
+Het is ook mogelijk om het font size juist te vergroten in plaats van te verkleinen, op het moment dat de venstergrootte kleiner wordt, in het onderstaande voorbeeld laat ik zien hoe dat kan.
+```css
+html {
+  font-size: clamp(3em, -4vw + 6em, 8.5em);
+}
+```
+
+### Conclusie
+Fluid typography is iets wat een website heel smooth kan laten maken en er is eigenlijk geen excuus om het op dit moment niet te gebruiken. De complexiteit die er eerst nodig was in de vorm van media queries met daarin ingewikkelde berekeningen, is nu niet meer nodig. Door ```clamp()``` te gebruiken kan je met één regel code precies bereiken wat je wil. Ik ga deze functie dan ook actief gebruiken in toekomstige projecten. Ik heb het in dit artikel over fluid typography gehad, maar dat is niet waarbij het stopt met de ```clamp()``` functie. Je kan dit namelijk voor letterlijk elk element gebruiken en na uitgebreid onderzoek gedaan te hebben, is dit naar mijn mening de beste tool om elementen fluid te maken.
+
+### Bronnen
+1. Coyier, C. (2020, 19 mei). Simplified Fluid Typography. CSS-Tricks. Geraadpleegd op 6 juli 2022, van https://css-tricks.com/simplified-fluid-typography/
+2. min(), max(), and clamp() are CSS magic! (2020, 21 april). [Video]. YouTube. https://www.youtube.com/watch?v=U9VF-4euyRo
+3. Modern Fluid Typography Using CSS Clamp. (2022, 17 januari). Smashing Magazine. Geraadpleegd op 6 juli 2022, van https://www.smashingmagazine.com/2022/01/modern-fluid-typography-css-clamp/
+4. Yuschick, D. (2021, 21 maart). Fluid Typography with CSS Clamp() is My New Favorite Thing. DEV Community. Geraadpleegd op 6 juli 2022, van https://dev.to/danielyuschick/fluid-typography-with-css-clamp-is-my-new-favorite-thing-4lg3
+5. Gill, N. S. (2021, 1 oktober). Undestanding Fluid Typography Best Practices and Benefits. XenonStack. Geraadpleegd op 6 juli 2022, van https://www.xenonstack.com/blog/fluid-typography-css-clamp
 
