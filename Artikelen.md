@@ -171,10 +171,19 @@ html {
 ```
 Met dit soort berekeningen wordt de complexiteit dus wel aardig groot als je deze tactiek ook echt voor meerdere elementen wil gaan gebruiken. Ik moet eerlijk bekennen dat dit voor mij in ieder geval wel te complex zou gaan worden.
 
-Een tijdje later kwam er een nieuwere oplossing met de introductie van ```min()``` en ```max()```. In het onderstaande voorbeeld kan je twee waarden opgeven; de één met een absolute unit en de ander met een relative unit. Met het gebruik van ```min()``` zal altijd de kleinste van de twee waarden aan worden gehouden. Zo zet je als het ware een maximum in de vorm van die absolute unit.
+Een tijdje later kwam er een betere oplossing met de introductie van ```min()``` en ```max()```. In het onderstaande voorbeeld kan je twee waarden opgeven; de één met een absolute unit en de ander met een relative unit. Met het gebruik van ```min()``` zal altijd de kleinste van de twee waarden aan worden gehouden. Zo zet je als het ware een maximum in de vorm van die absolute unit.
 ```css
 html {
   font-size: min(4vw, 22px);
 }
 ```
+
+Hetzelfde kan je doen met ```max()```. Alleen zal in dit geval altijd de grootste van de twee waarden aan worden gehouden. Zo zet je een minimum in de vorm van die absolute unit. In het obnderstaande geval zal de font size dus altijd 10vw zijn, tenzij deze vw groter is dan 30px, dan zal de size bij 30px blijven hangen.
+```css
+html {
+  font-size: max(10vw, 30px);
+}
+```
+
+### Moderne fluid typography
 
