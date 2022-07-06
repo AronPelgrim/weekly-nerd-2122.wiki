@@ -178,7 +178,7 @@ html {
 }
 ```
 
-Hetzelfde kan je doen met ```max()```. Alleen zal in dit geval altijd de grootste van de twee waarden aan worden gehouden. Zo zet je een minimum in de vorm van die absolute unit. In het obnderstaande geval zal de font size dus altijd 10vw zijn, tenzij deze vw kleiner is dan 30px, dan zal de size bij 30px blijven hangen.
+Hetzelfde kan je doen met ```max()```. Alleen zal in dit geval altijd de grootste van de twee waarden aan worden gehouden. Zo zet je een minimum in de vorm van die absolute unit. In het onderstaande geval zal het font size dus altijd 10vw zijn, tenzij deze vw kleiner is dan 30px, dan zal de size bij 30px blijven hangen.
 ```css
 html {
   font-size: max(10vw, 30px);
