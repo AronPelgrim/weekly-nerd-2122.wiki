@@ -186,5 +186,5 @@ html {
 ```
 
 ### Moderne fluid typography
-<img width="300" alt="Schermafbeelding 2022-03-08 144013" src="https://user-images.githubusercontent.com/74137185/177539918-d4aaa7a2-5808-485e-9bd3-021ef36753db.png">
+<img width="500" alt="Schermafbeelding 2022-03-08 144013" src="https://user-images.githubusercontent.com/74137185/177539918-d4aaa7a2-5808-485e-9bd3-021ef36753db.png">
 
